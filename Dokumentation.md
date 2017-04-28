@@ -1,0 +1,2 @@
+Har en full planering över vad jag behöver göra på slutprojektet och har visualiserat hur sidan ska se ut. Det var lite svårt då jag var lite osäker på vad som menades med kunskapskraven. Men efter att jag frågade daniel så var jag säker. Nu är det gasen i botten mot att påbörja projektet på riktigt. Ska börja skissa och sen blir det kodning.  
+28/4/2017
