@@ -3,3 +3,6 @@ Har en full planering över vad jag behöver göra på slutprojektet och har vis
 
 Målat skisser och gjort lite photoshop
 05/05/2017
+
+Börjat skriva html och css för att få huvudsidan att fungera. Gjorde även lite photoshop.
+08/05/2017
