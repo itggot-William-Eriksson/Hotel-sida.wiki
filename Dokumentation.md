@@ -6,3 +6,6 @@ Målat skisser och gjort lite photoshop
 
 Börjat skriva html och css för att få huvudsidan att fungera. Gjorde även lite photoshop.
 08/05/2017
+
+Har nästan skrivit klart den första sidan. Gjorde några javascript.
+22/05/2017
