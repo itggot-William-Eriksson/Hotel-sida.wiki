@@ -9,3 +9,6 @@ Börjat skriva html och css för att få huvudsidan att fungera. Gjorde även li
 
 Har nästan skrivit klart den första sidan. Gjorde några javascript.
 22/05/2017
+
+Har skrivit klart första sidan, bild sidan och om oss sidan. Fixat lite med stylesheets. 
+28/05/2017
