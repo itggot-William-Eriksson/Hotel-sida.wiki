@@ -1,5 +1,31 @@
-## Font
+## Typsnitt
 
 På sidan används typsnittet Roboto. Storleken är 30px i nav elementet, 90px i rubriker i texten, 60px i mindre rubriker och 20px i annan text.
 
 ![Picture showing how the font looks in the specific sizes used on the site](https://github.com/itggot-William-Eriksson/Hotel-sida/blob/master/misc/roboto_example.PNG?raw=true)
+
+## Bilder
+
+På sidan finns bilder i fyra olika format. 
+
+### Ikoner
+
+Ikoner har det bildförhållandet som de behöver. dvs. Efter hur bilden bör se ut. Storleken på ikoner varierar också men bör inte övergå 75px i höjd och 100px i bredd. En bra storlek att hålla sig till är 50px hög och 50 px bred. 
+
+### Vanliga bilder
+
+Vanliga bilder som visar hur saker ser ut. Dessa bilder ska ha bildförhållandet 1 : 1 och storleken är 500px i höjd och bredd. 
+
+### Porträtt
+
+Porträtt ska ha bildförhållandet 4 : 3 och höjden 500px.
+
+### Stora bakgrundsbilder
+
+Dessa bilder har inga specifika krav förutom att de bör vara ganska stora och ha större större brädd än höjd. Det viktiga är att de tar upp all plats.
+
+## Färger
+
+Sidan ska ha ett monokromt färgtema med färgerna svart, vit och det mesta däremellan. På bilden visas vilka färger som ska använda och det står i färgerna vilken färg det är. Om texten är vit bör man välja en ljusare färg om man ska skriva text på en bakgrund med den färgen. 
+
+![Bild som visar vilka färger som används och vilken typ av färg text ska ha på specifika bakgrunder](https://github.com/itggot-William-Eriksson/Hotel-sida/blob/master/misc/pallette_example.PNG?raw=true)
