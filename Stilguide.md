@@ -32,7 +32,7 @@ Sidan ska ha ett monokromt färgtema med färgerna svart, vit och det mesta där
 
 # Struktur
 
-Text på sidan skrivs i en kolumn bredvid en bild. Dessa kolumner ska ha bredden 500px. När man börjar skriva om något annat (text tillsammans med en annan bild eller text om något helt annat inte bara ett nytt stycke) så ska styckena delas av ett sträck och bilden och texten ska byta plats. Mer om struktur kan man hitta i [Skisserna](https://github.com/itggot-William-Eriksson/Hotel-sida/blob/master/misc/Skisser/Skisser.jpg?raw=true).
+Text på sidan skrivs i en kolumn bredvid en bild. Dessa kolumner ska ha bredden 500px. När man börjar skriva om något annat (text tillsammans med en annan bild eller text om något helt annat inte bara ett nytt stycke) så ska styckena delas av ett sträck och bilden och texten ska byta plats. Mer om struktur kan man hitta i [Skisserna](https://github.com/itggot-William-Eriksson/Hotel-sida/blob/master/misc/Skisser/Skisser.jpg?raw=true). Nav elementet ska vara 75 px högt och vara lika brett som skärmen. Där ska det finnas länkar och en logga(bild av typen icon) som är en länk till framsidan.
 
 # Länkar
 
