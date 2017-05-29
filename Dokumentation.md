@@ -13,4 +13,4 @@ Har nästan skrivit klart den första sidan. Gjorde några javascript.
 Har skrivit klart första sidan, bild sidan och om oss sidan. Fixat lite med stylesheets. 
 28/05/2017
 
-Har finslipat sidan med saker som typsnitt. Skrivit klart stilguiden och lagt till skisserna.
+Har finslipat sidan med saker som typsnitt. Skrivit klart stilguiden och lagt till skisserna. 29/05/2017
