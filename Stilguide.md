@@ -36,4 +36,4 @@ Text på sidan skrivs i en kolumn bredvid en bild. Dessa kolumner ska ha bredden
 
 # Länkar
 
-I nav elementet så ska länkar se ut som vanligt. På alla andra platser så får de en underline, blå färg om man inte besökt sidan och lila om man har gjort det(med blå och lila menar jag standardfärgerna på länkar)
+I nav elementet så ska länkar se ut som annan text i elementet. På alla andra platser så får de en underline, blå färg om man inte besökt sidan och lila om man har gjort det(med blå och lila menar jag standardfärgerna på länkar)
